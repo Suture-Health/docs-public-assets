@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.770 --> 00:00:04.480
+Custom templates remember where the
+signature and other fields go on your
+
+00:00:04.490 --> 00:00:07.000
+form, so you place them only once.
+
+00:00:07.010 --> 00:00:10.860
+Click the Settings gear. Under
+Organizations, click Custom templates,
+
+00:00:10.870 --> 00:00:12.780
+then Add Template.
+
+00:00:12.790 --> 00:00:16.320
+Click Upload sample document, and choose a
+sample of your form.
+
+00:00:16.330 --> 00:00:19.500
+It must be a PDF, up to two megabytes.
+
+00:00:19.510 --> 00:00:23.540
+Choose the template type. The internal
+name is filled in from it.
+
+00:00:23.550 --> 00:00:26.280
+This name is already in use, so make it
+more specific.
+
+00:00:26.290 --> 00:00:29.380
+You can't rename the template later.
+
+00:00:29.390 --> 00:00:33.100
+Click Add signature, then click the
+Physician Signature line.
+
+00:00:33.110 --> 00:00:36.180
+The field's bottom left corner lands where
+you click.
+
+00:00:36.190 --> 00:00:38.440
+Add the date signed the same way.
+
+00:00:38.450 --> 00:00:40.560
+If your form needs them, add a checkbox,
+
+00:00:40.570 --> 00:00:43.600
+or a text area for the physician's
+comments.
+
+00:00:43.610 --> 00:00:47.240
+Click Create template. Your team now finds
+it in the Template list
+
+00:00:47.250 --> 00:00:48.520
+on the Send page.
+
+00:00:48.530 --> 00:00:50.440
+When you stop using a template,
+
+00:00:50.450 --> 00:00:52.990
+disable it from the Custom templates page.

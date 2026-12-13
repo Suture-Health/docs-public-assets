@@ -1,105 +1,75 @@
 WEBVTT
 
-1
-00:00:00.640 --> 00:00:05.860
-This guide shows you how to add a new patient
-in SutureHealth right from the Send page.
+00:00:00.550 --> 00:00:04.660
+Here's how to add a new patient while
+preparing a document.
 
-2
-00:00:06.060 --> 00:00:10.120
-On the Send page, click Add Patient,
-just under the Patient field.
+00:00:04.670 --> 00:00:09.280
+On the Send page, click Add Patient, just
+under the Patient field.
 
-3
-00:00:10.680 --> 00:00:11.980
+00:00:09.290 --> 00:00:11.360
 The patient form opens.
 
-4
-00:00:13.040 --> 00:00:17.220
+00:00:11.370 --> 00:00:15.620
 Enter the patient's first and last name,
-their date of birth, and their gender.
+date of birth, and gender.
 
-5
-00:00:18.120 --> 00:00:21.220
-SutureHealth uses these details
-to recognize the patient.
+00:00:15.630 --> 00:00:19.240
+These details help identify existing
+records.
 
-6
-00:00:22.020 --> 00:00:24.460
-Add the patient record
-number from your own system,
+00:00:19.250 --> 00:00:22.460
+Add the patient record number from your
+own system. Next,
 
-7
-00:00:24.460 --> 00:00:26.760
-then the Social Security number.
+00:00:22.470 --> 00:00:26.080
+add the Social Security number. The full
+number is preferred,
 
-8
-00:00:27.420 --> 00:00:30.520
-The full number is preferred, but
-the last four digits work too.
+00:00:26.090 --> 00:00:28.460
+but the last four digits work too.
 
-9
-00:00:32.020 --> 00:00:32.820
-Enter the address.
+00:00:28.470 --> 00:00:31.940
+Fill in the address, including the
+required ZIP code.
 
-10
-00:00:33.380 --> 00:00:34.860
-The zip code is required.
+00:00:31.950 --> 00:00:33.540
+Then add a phone number.
 
-11
-00:00:35.540 --> 00:00:36.860
-Then, add a phone number.
+00:00:33.550 --> 00:00:37.020
+The first one you add becomes the primary
+phone.
 
-12
-00:00:37.460 --> 00:00:40.200
-The first one you add
-becomes the primary phone.
+00:00:37.030 --> 00:00:41.560
+Under Payer Mix, select every payer that
+applies. For Medicare,
 
-13
-00:00:40.400 --> 00:00:44.100
-Under Payer Mix, select
-every payer that applies.
+00:00:41.570 --> 00:00:46.960
+also enter the patient's M.B.I., their
+Medicare Beneficiary Identifier.
 
-14
-00:00:44.840 --> 00:00:50.320
-For Medicare, also enter the patient's MBI,
-their Medicare Beneficiary Identifier.
-
-15
-00:00:51.080 --> 00:00:53.000
+00:00:46.970 --> 00:00:49.420
 Click Add and select patient.
 
-16
-00:00:53.720 --> 00:00:58.020
-Mary Major is now in SutureHealth
-and already selected on the form,
+00:00:49.430 --> 00:00:53.200
+Mary Major now appears in the Patient
+field on the Send page.
 
-17
-00:00:58.460 --> 00:00:59.520
-ready for her document.
+00:00:53.210 --> 00:00:56.020
+You can continue preparing her document.
 
-18
-00:01:00.120 --> 00:01:03.840
-Her details stay protected on
-SutureHealth's HIPAA-compliant network.
+00:00:56.030 --> 00:00:59.360
+If you enter a similar patient with a
+different birth year,
 
-19
-00:01:04.580 --> 00:01:09.100
-If someone adds her again with a small
-difference, like another birth year,
+00:00:59.370 --> 00:01:03.380
+a warning highlights the differences.
+Compare both records.
 
-20
-00:01:09.800 --> 00:01:15.320
-SutureHealth warns that a similar patient
-already exists and lists what's different.
+00:01:03.390 --> 00:01:04.920
+If it's the same person,
 
-21
-00:01:15.460 --> 00:01:21.300
-If it's the same person, click Cancel and
-select her from the patient search instead.
-
-22
-00:01:21.780 --> 00:01:25.020
-SutureHealth. Making healthcare
-communication easier.
-
+00:01:04.930 --> 00:01:08.590
+click Cancel and select her from the
+patient search instead.
