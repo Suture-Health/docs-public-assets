@@ -1,0 +1,67 @@
+WEBVTT
+
+00:00:00.550 --> 00:00:03.560
+When your office's EHR is connected,
+
+00:00:03.570 --> 00:00:08.120
+SutureHealth matches each document to the
+patient's chart. When it can't,
+
+00:00:08.130 --> 00:00:11.320
+whoever prepares the document finishes the
+match.
+
+00:00:11.330 --> 00:00:13.420
+Open the document in your inbox.
+
+00:00:13.430 --> 00:00:15.860
+The orange banner says a patient match is
+required,
+
+00:00:15.870 --> 00:00:20.120
+and Approve stays unavailable until the
+patient is matched.
+
+00:00:20.130 --> 00:00:24.760
+Click Fix. At the top, you'll see the
+details the agency provided.
+
+00:00:24.770 --> 00:00:29.060
+If there's no match, click Search. This
+practice knows him as Rick,
+
+00:00:29.070 --> 00:00:32.120
+so change the first name and search again.
+
+00:00:32.130 --> 00:00:35.300
+Not in your EHR? If they're your
+provider's patient,
+
+00:00:35.310 --> 00:00:39.580
+add them and search again. If not, click
+Reject:
+
+00:00:39.590 --> 00:00:41.460
+This is not my patient.
+
+00:00:41.470 --> 00:00:44.740
+Select the patient, check the date of
+birth and the address,
+
+00:00:44.750 --> 00:00:47.320
+then click Map this patient.
+
+00:00:47.330 --> 00:00:51.400
+Check the header to confirm the match.
+Approve is now available.
+
+00:00:51.410 --> 00:00:54.760
+Click Approve to send the document to the
+physician for signature.
+
+00:00:54.770 --> 00:00:58.900
+After the physician signs, the integration
+files the signed document in
+
+00:00:58.910 --> 00:01:00.340
+the patient's chart.

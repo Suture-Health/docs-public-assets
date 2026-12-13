@@ -1,121 +1,71 @@
 WEBVTT
 
-1
-00:00:00.960 --> 00:00:03.520
-This guide shows you how
-to import many patients
+00:00:00.550 --> 00:00:06.340
+Here's how to import several patients at
+once, using a single spreadsheet.
 
-2
-00:00:03.520 --> 00:00:07.260
-into SutureHealth at once
-from one spreadsheet file.
+00:00:06.350 --> 00:00:10.900
+Bulk import is for agencies with the Bulk
+Patient Import subscription.
 
-3
-00:00:08.100 --> 00:00:09.960
-Bulk import is for agencies
+00:00:10.910 --> 00:00:15.960
+Click Patients in the left menu. Your
+import files are listed here.
 
-4
-00:00:09.960 --> 00:00:12.160
-with the Bulk Patient Import subscription.
+00:00:15.970 --> 00:00:19.060
+Click Upload patient file. Download the
+template,
 
-5
-00:00:12.940 --> 00:00:14.460
-Click Patients in the left menu.
+00:00:19.070 --> 00:00:23.040
+and add one row per patient, keeping the
+same columns.
 
-6
-00:00:15.180 --> 00:00:17.380
-Your import files are listed here.
+00:00:23.050 --> 00:00:26.420
+Then save it as a C.S.V. file.
 
-7
-00:00:17.880 --> 00:00:19.540
-Click Upload patient file.
+00:00:26.430 --> 00:00:30.000
+Drag the file into the window, or click
+Upload and choose it.
 
-8
-00:00:20.480 --> 00:00:23.300
-Download the template and
-add one row per patient,
+00:00:30.010 --> 00:00:34.080
+One file can hold up to five hundred
+patients.
 
-9
-00:00:24.040 --> 00:00:28.040
-keeping the same columns,
-then save it as a CSV file.
+00:00:34.090 --> 00:00:37.520
+The first time you import a file, match
+its organization I.D.
 
-10
-00:00:29.140 --> 00:00:32.940
-Drag the file into the window
-or click Upload and choose it.
+00:00:37.530 --> 00:00:42.100
+to the correct office. Type the I.D. next
+to that office. Here,
 
-11
-00:00:33.600 --> 00:00:35.880
-One file can hold up to 500 patients.
+00:00:42.110 --> 00:00:47.180
+it's D.H.H. zero one for Demo Home Health.
+Click OK.
 
-12
-00:00:36.300 --> 00:00:39.180
-The first time, SutureHealth
-asks which office
+00:00:47.190 --> 00:00:51.400
+The import runs in the background. When
+the file finishes processing,
 
-13
-00:00:39.180 --> 00:00:42.360
-the organization ID in
-your file belongs to.
+00:00:51.410 --> 00:00:54.220
+click it to check the result for each
+patient.
 
-14
-00:00:42.860 --> 00:00:46.640
-Type it next to the office, here, DHH01,
+00:00:54.230 --> 00:00:57.800
+Here, three patients were added, and one
+row failed.
 
-15
-00:00:47.060 --> 00:00:49.280
-for Demo Home Health, and click OK.
+00:00:57.810 --> 00:01:02.900
+The reason is on the row: the M.B.I. is
+one character short.
 
-16
-00:00:50.260 --> 00:00:53.000
-SutureHealth imports the
-patients in the background,
+00:01:02.910 --> 00:01:06.720
+Fix it in your file, and upload just that
+row again.
 
-17
-00:00:53.380 --> 00:00:56.900
-securely, on its HIPAA-compliant network.
+00:01:06.730 --> 00:01:09.260
+This time the import was successful.
 
-18
-00:00:56.900 --> 00:00:58.260
-When the file is done,
-
-19
-00:00:58.740 --> 00:01:00.540
-click it to see each patient's result.
-
-20
-00:01:01.180 --> 00:01:04.020
-Here, three patients were
-added and one row failed.
-
-21
-00:01:04.660 --> 00:01:05.960
-The reason is on the row.
-
-22
-00:01:06.580 --> 00:01:08.640
-The MBI is one character short.
-
-23
-00:01:09.420 --> 00:01:12.380
-Fix it in your file and
-upload just that row again.
-
-24
-00:01:12.740 --> 00:01:15.000
-This time, a file imports successfully.
-
-25
-00:01:15.660 --> 00:01:18.220
-All four patients are now in SutureHealth,
-
-26
-00:01:18.940 --> 00:01:20.900
-ready to choose on the Send page.
-
-27
-00:01:21.380 --> 00:01:24.920
-SutureHealth, making healthcare
-communication easier.
-
+00:01:09.270 --> 00:01:12.890
+All four patients are available to select
+on the Send page.

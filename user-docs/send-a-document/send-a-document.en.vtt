@@ -1,131 +1,94 @@
 WEBVTT
 
-1
-00:00:00.610 --> 00:00:04.240
-This guide shows you how to send
-a document in SutureHealth,
+00:00:00.550 --> 00:00:04.480
+Here's how to send a document for
+signature, from uploading the P.D.F.
 
-2
-00:00:04.840 --> 00:00:07.920
-from uploading the PDF to
-sending it for signature.
+00:00:04.490 --> 00:00:07.180
+to choosing the right physician.
 
-3
-00:00:09.060 --> 00:00:10.500
-First, upload your document.
+00:00:07.190 --> 00:00:10.300
+First, upload your document. Click Upload
+PDF,
 
-4
-00:00:11.320 --> 00:00:14.800
-Click Upload PDF and choose
-the file from your computer.
+00:00:10.310 --> 00:00:13.200
+and choose the file from your computer.
 
-5
-00:00:15.440 --> 00:00:17.000
-Next, choose a template.
+00:00:13.210 --> 00:00:16.100
+Next, choose a template. Click the
+Template dropdown,
 
-6
-00:00:17.860 --> 00:00:21.420
-Click the Template dropdown and
-select the one for this document.
-
-7
-00:00:21.640 --> 00:00:23.520
+00:00:16.110 --> 00:00:20.900
+and select the one for this document.
 Here, Recertification.
 
-8
-00:00:24.500 --> 00:00:25.760
-Now find the patient.
+00:00:20.910 --> 00:00:23.980
+Now find the patient. Type their name or
+record number in the
 
-9
-00:00:25.760 --> 00:00:31.220
-Type their name or record number in the Patient
-field and select them from the results.
+00:00:23.990 --> 00:00:26.580
+Patient field and select them from the
+results.
 
-10
-00:00:31.940 --> 00:00:35.420
-If the patient isn't in SutureHealth
-yet, click Add Patient.
+00:00:26.590 --> 00:00:29.820
+If they're missing from the list, click
+Add Patient.
 
-11
-00:00:36.640 --> 00:00:37.860
-Then choose the signer.
+00:00:29.830 --> 00:00:33.780
+Then choose the signer. Type their name or
+N.P.I.
 
-12
-00:00:38.420 --> 00:00:40.020
-Type their name or NPI.
-
-13
-00:00:40.700 --> 00:00:42.920
+00:00:33.790 --> 00:00:36.580
 Each result shows where the signer works.
 
-14
-00:00:43.660 --> 00:00:46.060
+00:00:36.590 --> 00:00:39.040
 A signer at one location takes one click.
 
-15
-00:00:46.640 --> 00:00:48.300
-Sam Example works at two.
+00:00:39.050 --> 00:00:42.180
+Sam Example works at two. Select the
+signer,
 
-16
-00:00:48.800 --> 00:00:52.680
-Select the signer, then click the
-location this document goes to.
+00:00:42.190 --> 00:00:45.080
+then click the location this document goes
+to.
 
-17
-00:00:53.420 --> 00:00:54.680
-Set the effective date.
+00:00:45.090 --> 00:00:47.840
+Set the effective date. Click the date
+field,
 
-18
-00:00:54.680 --> 00:00:56.300
-Click the Date field.
+00:00:47.850 --> 00:00:51.780
+choose the date from the calendar, and
+confirm it matches the document.
 
-19
-00:00:56.940 --> 00:01:00.360
-Choose the date from the calendar
-and confirm it matches the document.
+00:00:51.790 --> 00:00:53.860
+Enter the primary I.C.D. 10 code,
 
-20
-00:01:01.400 --> 00:01:07.180
-Enter the primary ICD-10 code and select the
-diagnosis that matches it from the list.
+00:00:53.870 --> 00:00:57.570
+and select the diagnosis that matches it
+from the list.
 
-21
-00:01:07.900 --> 00:01:11.500
-The template places the signature
-and date boxes for you.
+00:00:57.580 --> 00:01:01.260
+The template places the signature and date
+boxes for you.
 
-22
-00:01:11.960 --> 00:01:15.820
-To add another field, click
-its tool, like the checkbox.
+00:01:01.270 --> 00:01:04.880
+To add another field, click its tool, like
+the checkbox,
 
-23
-00:01:16.200 --> 00:01:18.240
-Then click where it goes on the page.
+00:01:04.890 --> 00:01:07.440
+then click where it goes on the page.
 
-24
-00:01:19.100 --> 00:01:20.540
-Finally, click Send.
+00:01:07.450 --> 00:01:11.080
+Check the patient and signer one last
+time. When you're ready,
 
-25
-00:01:20.540 --> 00:01:27.300
-The document goes straight to the physician
-securely on SutureHealth's HIPAA-compliant network.
+00:01:11.090 --> 00:01:13.700
+click Send to deliver the document to the
+physician.
 
-26
-00:01:27.540 --> 00:01:29.720
-You've sent a document with SutureHealth.
+00:01:13.710 --> 00:01:16.820
+To see whether the physician has signed
+the document,
 
-27
-00:01:30.480 --> 00:01:33.120
-Follow its status anytime
-on the Track page.
-
-28
-00:01:33.700 --> 00:01:34.500
-SutureHealth.
-
-29
-00:01:35.040 --> 00:01:37.200
-Making healthcare communication easier.
-
+00:01:16.830 --> 00:01:18.990
+follow its status on the Track page.
