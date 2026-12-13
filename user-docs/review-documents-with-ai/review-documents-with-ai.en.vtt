@@ -1,63 +1,74 @@
 WEBVTT
 
-00:00:00.400 --> 00:00:03.200
-In SutureHealth, you can use AI
-
-00:00:03.240 --> 00:00:07.510
-to help review a document
+00:00:00.400 --> 00:00:05.170
+Use AI to check an order in your Inbox
 before you approve it.
 
-00:00:07.580 --> 00:00:09.770
-Open the order in your Inbox.
-
-00:00:10.120 --> 00:00:14.010
-Next to the title,
+00:00:05.420 --> 00:00:09.370
+Next to the document title,
 select Review 2 issues.
 
-00:00:14.700 --> 00:00:16.610
-Start with the effective date.
+00:00:09.860 --> 00:00:13.390
+Match the numbers in the sidebar
+to the highlights on the form.
 
-00:00:16.900 --> 00:00:19.080
-The order says December 1st,
+00:00:13.860 --> 00:00:15.470
+Check the effective date.
 
-00:00:19.120 --> 00:00:22.050
-but the request says December 2nd.
+00:00:15.620 --> 00:00:19.650
+The date on the request is one day later
+than the date on the order.
 
-00:00:22.540 --> 00:00:26.190
-Match the number in the sidebar
-to the date on the form.
+00:00:20.020 --> 00:00:23.950
+Once you confirm the correct date,
+open the calendar in the header.
 
-00:00:26.300 --> 00:00:28.740
-Now select Signature box.
+00:00:24.240 --> 00:00:27.400
+Select December 1st, then choose Confirm.
 
-00:00:28.780 --> 00:00:33.130
+00:00:27.440 --> 00:00:32.250
+The dates now match, so the issue
+is marked fixed automatically.
+
+00:00:32.740 --> 00:00:34.590
+Select Signature box.
+
+00:00:34.680 --> 00:00:37.800
 The solid red outline shows
-where the signature would appear.
+a current box.
 
-00:00:33.740 --> 00:00:37.990
-The dashed blue outline
-marks the line that AI found.
+00:00:37.840 --> 00:00:41.850
+The dashed blue outline marks
+the line that AI found.
 
-00:00:38.600 --> 00:00:41.870
-Select Hide highlights
-to check the printed form.
+00:00:42.000 --> 00:00:45.520
+If AI flags something incorrectly,
+choose Dismiss.
 
-00:00:42.300 --> 00:00:45.510
-Here, the box sits above
-the signature line.
+00:00:45.560 --> 00:00:47.840
+Here, the box really is too high,
 
-00:00:46.000 --> 00:00:49.130
-Select Show highlights
-to see the outlines again.
+00:00:47.880 --> 00:00:50.720
+so select Undo to bring the issue back.
 
-00:00:49.560 --> 00:00:52.870
+00:00:50.760 --> 00:00:54.800
+If you resolve an issue another way,
+select Mark as fixed.
+
+00:00:54.840 --> 00:00:56.760
+This records your decision
+
+00:00:56.800 --> 00:01:00.270
+without moving the box
+or approving the order.
+
+00:01:00.580 --> 00:01:02.930
+You can undo a manual decision.
+
+00:01:03.340 --> 00:01:06.310
 Choose Close review
-to return to your Inbox.
+to return to the Inbox.
 
-00:00:53.420 --> 00:00:57.040
-Follow up with the sender about
-any differences before you approve.
-
-00:00:57.080 --> 00:01:01.270
-You decide when the order
-is ready for the physician.
+00:01:06.720 --> 00:01:10.310
+Check any remaining concerns
+before you approve the order.
