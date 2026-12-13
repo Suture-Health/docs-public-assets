@@ -1,89 +1,85 @@
 WEBVTT
 
-1
-00:00:00.000 --> 00:00:04.200
-This guide shows you the
-Revenue page in SutureHealth:
+00:00:00.550 --> 00:00:03.880
+This guide shows you the Revenue page in
+SutureHealth:
 
-2
-00:00:04.200 --> 00:00:09.960
+00:00:03.890 --> 00:00:07.660
 what your signed documents are worth, and
-how to filter, export, and bill them.
+how to filter,
 
-3
-00:00:10.580 --> 00:00:12.600
+00:00:07.670 --> 00:00:09.240
+export and bill them.
+
+00:00:09.250 --> 00:00:11.600
 Click Revenue in the menu on the left.
 
-4
-00:00:13.300 --> 00:00:18.260
-It lists every certification and recertification
-you've signed that you can bill for.
+00:00:11.610 --> 00:00:15.100
+It lists every certification and
+recertification you've signed that you
 
-5
-00:00:18.740 --> 00:00:22.300
-At the top, see what you've earned
-in the last 30 days,
+00:00:15.110 --> 00:00:16.480
+can bill for.
 
-6
-00:00:22.300 --> 00:00:27.680
-the year to date, and all time,
-in dollars and in RVUs.
+00:00:16.490 --> 00:00:19.940
+At the top, see what you've earned in the
+last thirty days,
 
-7
-00:00:27.680 --> 00:00:31.400
-Each row is one signed
-document: the patient,
+00:00:19.950 --> 00:00:24.620
+the year to date, and all time, in dollars
+and in R.V.U.s.
 
-8
-00:00:31.400 --> 00:00:35.000
-the signing provider,
-the agency that sent it,
+00:00:24.630 --> 00:00:28.780
+Each row is one signed document: the
+patient, the signing provider,
 
-9
-00:00:35.000 --> 00:00:39.720
-the service date, the diagnosis, and
-the billing code with its amount.
+00:00:28.790 --> 00:00:32.840
+the agency that sent it, the service date,
+the diagnosis,
 
-10
-00:00:40.540 --> 00:00:42.900
-To narrow it down, click Filters.
+00:00:32.850 --> 00:00:35.340
+and the billing code with its amount.
 
-11
-00:00:43.960 --> 00:00:48.100
-Choose a provider, a statement
-month, or a service date range.
+00:00:35.350 --> 00:00:39.720
+To narrow it down, click Filters. Choose a
+provider, the statement month,
 
-12
-00:00:48.100 --> 00:00:49.940
-The total updates to match.
+00:00:39.730 --> 00:00:44.300
+or a service date range. The total updates
+to match.
 
-13
-00:00:50.700 --> 00:00:55.520
+00:00:44.310 --> 00:00:46.280
 Click any row to open the signed document,
+
+00:00:46.290 --> 00:00:49.160
 and download a copy if you need one.
 
-14
-00:00:55.520 --> 00:01:02.720
-Once you've billed a document, click Mark as
-Billed in its row, so nothing gets billed twice.
+00:00:49.170 --> 00:00:52.400
+Once you've billed a document, click Mark
+as Billed in its row,
 
-15
-00:01:03.680 --> 00:01:07.020
-To send the report to your
-billing team, click Export.
+00:00:52.410 --> 00:00:54.420
+so nothing gets billed twice.
 
-16
-00:01:07.700 --> 00:01:13.940
-You get an Excel file with every row
-in your view, NPIs and payer included.
+00:00:54.430 --> 00:00:58.240
+To send the report to your billing team,
+click Export.
 
-17
-00:01:14.620 --> 00:01:21.160
-Revenue updates each time you sign, and it all
-stays on SutureHealth's HIPAA-compliant network.
+00:00:58.250 --> 00:01:01.400
+You get an Excel file with every row in
+your view,
 
-18
-00:01:21.160 --> 00:01:25.060
+00:01:01.410 --> 00:01:03.840
+N.P.I.s and payer included.
+
+00:01:03.850 --> 00:01:06.120
+Revenue updates each time you sign,
+
+00:01:06.130 --> 00:01:10.000
+and it all stays on SutureHealth's HIPAA
+compliant network.
+
+00:01:10.010 --> 00:01:13.690
 SutureHealth. Making healthcare
 communication easier.
 
