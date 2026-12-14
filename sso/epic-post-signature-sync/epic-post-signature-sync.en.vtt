@@ -1,0 +1,63 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.590
+What happens in Epic after you
+sign a document in SutureHealth?
+
+00:00:04.600 --> 00:00:10.190
+In this simulation, we’ll follow one
+home health recertification for John Doe.
+
+00:00:10.200 --> 00:00:12.890
+Start in your SutureHealth Inbox.
+
+00:00:12.900 --> 00:00:15.470
+Review the document and click Sign.
+
+00:00:15.480 --> 00:00:17.240
+SutureHealth matches the patient
+
+00:00:17.250 --> 00:00:19.910
+and sends the signed PDF to Epic.
+
+00:00:19.920 --> 00:00:23.110
+In Epic, open the patient’s chart.
+
+00:00:23.120 --> 00:00:26.170
+Under Chart Review, select Media.
+
+00:00:26.180 --> 00:00:28.970
+Open the recertification
+from Demo Home Health.
+
+00:00:28.980 --> 00:00:30.530
+Here’s the same document,
+
+00:00:30.540 --> 00:00:33.890
+with the physician’s
+signature and the date.
+
+00:00:33.900 --> 00:00:37.250
+For eligible home health
+certifications and recertifications,
+
+00:00:37.260 --> 00:00:39.670
+you can also sync charges.
+
+00:00:39.680 --> 00:00:42.650
+In this example, open Charge Capture.
+
+00:00:42.660 --> 00:00:46.870
+You’ll see the
+recertification code, G0179,
+
+00:00:46.880 --> 00:00:49.370
+and the diagnosis code.
+
+00:00:49.380 --> 00:00:53.050
+Your organization’s usual billing
+checks in Epic still apply
+
+00:00:53.060 --> 00:00:55.530
+before the claim goes to the payer.
+
