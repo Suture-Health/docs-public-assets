@@ -1,0 +1,69 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.590
+Where does a signed
+document go in athenaOne?
+
+00:00:03.600 --> 00:00:08.190
+In this simulation, we’ll follow a home
+health recertification for John Doe.
+
+00:00:08.200 --> 00:00:10.290
+In your SutureHealth Inbox,
+
+00:00:10.300 --> 00:00:12.940
+review the document and click Sign.
+
+00:00:12.950 --> 00:00:14.440
+SutureHealth matches the patient
+
+00:00:14.450 --> 00:00:17.090
+and files the signed PDF in the chart.
+
+00:00:17.100 --> 00:00:20.290
+In athenaOne, open
+the clinical document.
+
+00:00:20.300 --> 00:00:21.690
+Check the patient’s name,
+
+00:00:21.700 --> 00:00:25.390
+then look below the document
+details for the signed copy.
+
+00:00:25.400 --> 00:00:28.590
+Here, Document Label shows
+the type of document.
+
+00:00:28.600 --> 00:00:30.990
+If your practice hasn’t
+mapped that type,
+
+00:00:31.000 --> 00:00:33.390
+look for it under Internal Note instead.
+
+00:00:33.400 --> 00:00:36.290
+If your practice has
+enabled claim creation,
+
+00:00:36.300 --> 00:00:39.590
+open the claim and go to
+Charge Summary and Actions.
+
+00:00:39.600 --> 00:00:45.290
+For this recertification,
+the procedure code is G0179.
+
+00:00:45.300 --> 00:00:48.790
+Check the date, diagnosis,
+units, and charge amount.
+
+00:00:48.800 --> 00:00:51.590
+The document and charge sync separately.
+
+00:00:51.600 --> 00:00:53.390
+If you see a billing alert,
+
+00:00:53.400 --> 00:00:56.590
+check for an existing
+charge before you retry.
