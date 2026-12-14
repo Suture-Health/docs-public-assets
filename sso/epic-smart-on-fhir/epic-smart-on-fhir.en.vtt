@@ -1,0 +1,58 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.030
+Here’s how to sign in to SutureHealth
+from Epic
+
+00:00:03.040 --> 00:00:05.630
+using SMART on FHIR.
+
+00:00:05.640 --> 00:00:08.970
+In the Epic toolbar, click SutureHealth.
+
+00:00:08.980 --> 00:00:11.530
+The first time you open SutureHealth,
+
+00:00:11.540 --> 00:00:13.650
+enter your username and password.
+
+00:00:13.660 --> 00:00:16.110
+Then click Link Accounts.
+
+00:00:16.120 --> 00:00:19.190
+This signs you in and links your
+SutureHealth account to Epic,
+
+00:00:19.200 --> 00:00:22.570
+so you won’t need to enter your password
+next time.
+
+00:00:22.580 --> 00:00:24.530
+Let’s see how that works.
+
+00:00:24.540 --> 00:00:26.350
+Open your profile in the lower left
+
+00:00:26.360 --> 00:00:28.470
+and click Logout.
+
+00:00:28.480 --> 00:00:30.030
+Now you’re back in Epic.
+
+00:00:30.040 --> 00:00:32.890
+The next time you want to open
+SutureHealth,
+
+00:00:32.900 --> 00:00:35.730
+just click the same button in the
+toolbar.
+
+00:00:35.740 --> 00:00:38.330
+As long as you’re signed in to Epic,
+
+00:00:38.340 --> 00:00:40.790
+your Inbox opens automatically.
+
+00:00:40.800 --> 00:00:42.910
+No need to enter a password again.
+
