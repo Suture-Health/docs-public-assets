@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:04.790
+How does Care Plan Oversight time become a
+claim in athenaOne?
+
+00:00:04.800 --> 00:00:10.090
+In the SutureHealth Inbox, open Jane Doe’s
+home health recertification.
+
+00:00:10.100 --> 00:00:12.190
+Expand Add CPO.
+
+00:00:12.200 --> 00:00:14.790
+Check the date, select the work you
+performed,
+
+00:00:14.800 --> 00:00:18.190
+and enter the actual time you spent on
+oversight.
+
+00:00:18.200 --> 00:00:21.490
+Here, the physician recorded 35 minutes.
+
+00:00:21.500 --> 00:00:23.990
+Signing saves those minutes with the
+document.
+
+00:00:24.000 --> 00:00:28.390
+For work outside a document, open CPO from
+the sidebar.
+
+00:00:28.400 --> 00:00:31.390
+Select Jane, record 10 more minutes
+
+00:00:31.400 --> 00:00:34.390
+for a separate report review and nurse
+call,
+
+00:00:34.400 --> 00:00:36.990
+then choose CPO only.
+
+00:00:37.000 --> 00:00:39.890
+At month’s end, SutureHealth checks the
+recorded time
+
+00:00:39.900 --> 00:00:42.290
+against the signed care plan.
+
+00:00:42.300 --> 00:00:47.390
+Jane has 45 qualifying minutes, above
+Medicare’s 30-minute threshold.
+
+00:00:47.400 --> 00:00:52.290
+After matching Jane and her provider,
+SutureHealth creates a claim in athenaOne.
+
+00:00:52.300 --> 00:00:54.390
+Under Charge Summary and Actions,
+
+00:00:54.400 --> 00:00:58.290
+look for G0181, the home health oversight
+code.
+
+00:00:58.300 --> 00:01:02.590
+Open the monthly report under Additional
+Supporting Documentation.
+
+00:01:02.600 --> 00:01:06.690
+Check the patient, provider, billing
+month, and total minutes.
+
+00:01:06.700 --> 00:01:09.790
+The activity log shows when the physician
+did the work,
+
+00:01:09.800 --> 00:01:12.790
+what they did, and how long each entry
+took.
+
+00:01:12.800 --> 00:01:15.190
+Your billing team reviews the supporting
+details
+
+00:01:15.200 --> 00:01:19.190
+and confirms Medicare requirements before
+submitting the claim.
