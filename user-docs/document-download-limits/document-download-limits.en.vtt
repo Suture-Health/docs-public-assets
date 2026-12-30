@@ -1,0 +1,165 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:02.940
+How can you stop someone
+with legitimate access
+
+00:00:02.940 --> 00:00:05.610
+from copying hundreds
+of documents at once?
+
+00:00:06.220 --> 00:00:09.770
+As an organization
+administrator, open Settings,
+
+00:00:10.460 --> 00:00:13.450
+choose Organizations, then
+Sign-in and security.
+
+00:00:14.000 --> 00:00:16.810
+Under Suspicious activity, select Manage.
+
+00:00:17.380 --> 00:00:20.890
+Each document in a ZIP file counts
+toward that person's limits.
+
+00:00:21.200 --> 00:00:26.530
+The defaults are 300 per minute
+and 750 over a rolling 24 hours.
+
+00:00:27.060 --> 00:00:30.330
+Choose Monitoring to see which
+requests would exceed either limit.
+
+00:00:30.880 --> 00:00:34.350
+Downloads continue, and you can
+review them without sending alerts.
+
+00:00:34.900 --> 00:00:36.990
+To intervene, choose Enabled.
+
+00:00:37.880 --> 00:00:40.670
+Challenge requires access
+to the user's verified email.
+
+00:00:41.220 --> 00:00:43.840
+Choose Block if you need
+to stop the download even
+
+00:00:43.840 --> 00:00:45.990
+when the employee controls that inbox.
+
+00:00:46.660 --> 00:00:49.240
+Turn on both notifications
+so the user and your
+
+00:00:49.240 --> 00:00:51.640
+organization administrators
+know what happened.
+
+00:00:51.640 --> 00:00:53.330
+Then save your changes.
+
+00:00:53.840 --> 00:00:55.130
+Let's see both outcomes.
+
+00:00:55.220 --> 00:00:58.170
+This practice set its daily limit to 700.
+
+00:00:58.560 --> 00:01:01.710
+John has reached it
+and requests 50 more documents.
+
+00:01:02.280 --> 00:01:04.710
+With Challenge, John's download pauses.
+
+00:01:05.280 --> 00:01:07.570
+He sees a request for a six-digit code.
+
+00:01:08.120 --> 00:01:10.710
+His alert explains why
+the download paused.
+
+00:01:11.060 --> 00:01:13.090
+A separate email contains the code.
+
+00:01:13.640 --> 00:01:16.430
+If John started this
+download, he copies the code.
+
+00:01:16.680 --> 00:01:18.250
+It expires in five minutes.
+
+00:01:18.560 --> 00:01:21.270
+He pastes it here
+and selects Verify download.
+
+00:01:21.360 --> 00:01:23.710
+That approves only this request.
+
+00:01:23.940 --> 00:01:27.340
+If he didn't request the download,
+he should never share the code.
+
+00:01:27.340 --> 00:01:30.450
+He should contact his
+administrator immediately.
+
+00:01:31.240 --> 00:01:32.870
+Administrators also get an alert.
+
+00:01:33.200 --> 00:01:35.320
+They can select Review activity to see
+
+00:01:35.320 --> 00:01:37.210
+whether John completed verification.
+
+00:01:37.740 --> 00:01:40.270
+With Block, the entire request stops.
+
+00:01:40.480 --> 00:01:42.410
+There's no code to override the limit.
+
+00:01:42.840 --> 00:01:45.080
+John's email tells him
+he can try again when
+
+00:01:45.080 --> 00:01:46.830
+the request fits within the limit.
+
+00:01:47.360 --> 00:01:50.240
+The administrator's email
+shows how many documents John
+
+00:01:50.240 --> 00:01:53.310
+already downloaded and how
+many more he requested.
+
+00:01:53.820 --> 00:01:56.090
+Select Review activity to investigate.
+
+00:01:56.680 --> 00:01:59.910
+Here, 700 documents had
+already gone through.
+
+00:02:00.180 --> 00:02:01.670
+The next 50 were blocked.
+
+00:02:02.060 --> 00:02:04.540
+You can also open View
+detections to check for
+
+00:02:04.540 --> 00:02:07.650
+repeated attempts, even
+if email alerts are off.
+
+00:02:08.160 --> 00:02:09.770
+Confirm the request with the user.
+
+00:02:10.060 --> 00:02:13.320
+If you suspect misuse, review
+their access and follow
+
+00:02:13.320 --> 00:02:15.990
+your organization's
+security reporting process.
